@@ -1,0 +1,22 @@
+# 허용 목록 방식: 소스만 올린다. 실행 기록·파일 목록·내장 Python·배포판은 올리지 않는다.
+/*
+!/.gitignore
+!/README.md
+!/README.txt
+!/LICENSE
+!/requirements.txt
+!/gui.py
+!/main.py
+!/hwp2hwpx/
+!/tests/
+!/app_entry/
+!/build/
+/build/*
+!/build/portable_build.py
+!/resources/
+/resources/*
+!/resources/README.md
+
+__pycache__/
+*.pyc
+.pytest_cache/
